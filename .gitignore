@@ -1,0 +1,11 @@
+# Bases de datos generadas localmente
+jsp/db/*.db
+
+# Dependencias/artefactos de servidores Java
+jsp/WEB-INF/lib/*.jar
+
+# Archivos del sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
